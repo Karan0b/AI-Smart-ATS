@@ -1,0 +1,17 @@
+# API Keys & Secrets
+.env
+
+# Vector Database
+resume_vector_db/
+
+# Resume PDFs and JSON backups
+resumes/
+master_resume_data.json
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
